@@ -1,0 +1,346 @@
+/* ===========================
+   BODY
+=========================== */
+
+body{
+    margin:0;
+    padding:0;
+    font-family:'Georgia', serif;
+
+    background:linear-gradient(
+        135deg,
+        #fff0f5,
+        #ffd1dc,
+        #fff8dc
+    );
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow-x:hidden;
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.welcome-card{
+
+    width:85%;
+    max-width:650px;
+
+    padding:35px;
+
+    text-align:center;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,0.25);
+
+    backdrop-filter:blur(15px);
+
+    border:2px solid rgba(255,255,255,0.4);
+
+    box-shadow:0 8px 32px rgba(0,0,0,0.15);
+
+    animation:fadeIn 1s ease;
+}
+
+/* ===========================
+   TEXT
+=========================== */
+
+.welcome-card h1{
+    color:#d4af37;
+    font-size:34px;
+    line-height:1.3;
+}
+
+.welcome-card p{
+    color:#555;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.couple-name{
+    color:#b8860b;
+    font-size:32px;
+    font-weight:bold;
+    text-shadow:0 0 10px rgba(212,175,55,0.6);
+    margin:10px 0;
+}
+
+.love-quote{
+    font-style:italic;
+    color:#8b5a5a;
+    font-size:20px;
+    line-height:1.7;
+    margin:20px 0;
+}
+
+.see-you{
+    color:#d4af37;
+    font-size:30px;
+    text-shadow:0 0 8px rgba(212,175,55,0.5);
+}
+
+/* ===========================
+   INPUT
+=========================== */
+
+input{
+
+    width:90%;
+
+    padding:14px;
+
+    margin-top:15px;
+
+    border:2px solid #e8a0bf;
+
+    border-radius:10px;
+
+    font-size:17px;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+button{
+
+    margin-top:20px;
+
+    padding:14px 30px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#d4af37;
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+}
+
+button:hover{
+    background:#c49b25;
+}
+
+.location-btn,
+.rsvp-btn{
+
+    display:inline-block;
+
+    padding:14px 30px;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:30px;
+
+    margin-top:15px;
+
+    font-size:17px;
+
+    transition:.3s;
+}
+
+.location-btn{
+    background:#d4af37;
+}
+
+.location-btn:hover{
+    background:#c59b20;
+    transform:scale(1.05);
+}
+
+.rsvp-btn{
+    background:#25D366;
+    font-weight:bold;
+}
+
+.rsvp-btn:hover{
+    background:#1ebc57;
+    transform:scale(1.05);
+}
+
+/* ===========================
+   IMAGE
+=========================== */
+
+.couple-img{
+    display:block;
+    width:250px;
+    height:auto;
+    margin:20px auto;
+    border-radius:20px;
+    border:4px solid #d4af37;
+}
+
+/* ===========================
+   PAGES
+=========================== */
+
+#welcome-page,
+#main-page,
+#thankyou-page{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    animation:fadeIn 1s ease;
+}
+
+/* ===========================
+   HEARTS
+=========================== */
+
+.hearts{
+
+    position:fixed;
+
+    width:100%;
+    height:100%;
+
+    top:0;
+    left:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+}
+
+.hearts span{
+
+    position:absolute;
+
+    bottom:-50px;
+
+    animation:floatHeart 10s linear infinite;
+
+    font-size:25px;
+
+    opacity:.3;
+}
+
+.hearts span:nth-child(1){left:10%;}
+.hearts span:nth-child(2){left:30%;animation-duration:8s;}
+.hearts span:nth-child(3){left:50%;animation-duration:12s;}
+.hearts span:nth-child(4){left:70%;animation-duration:9s;}
+.hearts span:nth-child(5){left:90%;animation-duration:11s;}
+
+/* ===========================
+   PETALS
+=========================== */
+
+.petal{
+    position:fixed;
+    top:-20px;
+    font-size:25px;
+    animation:fall linear infinite;
+    z-index:999;
+    pointer-events:none;
+}
+
+/* ===========================
+   ANIMATIONS
+=========================== */
+
+@keyframes floatHeart{
+
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(-110vh);
+    }
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes fall{
+
+    0%{
+        transform:translateY(-50px) rotate(0deg);
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media (max-width:480px){
+
+    .welcome-card{
+        width:90%;
+        padding:25px;
+    }
+
+    .welcome-card h1{
+        font-size:28px;
+    }
+
+    .welcome-card p{
+        font-size:16px;
+        line-height:1.7;
+    }
+
+    .couple-name{
+        font-size:26px;
+    }
+
+    .love-quote{
+        font-size:17px;
+    }
+
+    .see-you{
+        font-size:24px;
+    }
+
+    input{
+        font-size:16px;
+        padding:12px;
+    }
+
+    button,
+    .location-btn,
+    .rsvp-btn{
+        font-size:16px;
+        padding:12px 24px;
+    }
+
+    .couple-img{
+        width:210px;
+    }
+}
